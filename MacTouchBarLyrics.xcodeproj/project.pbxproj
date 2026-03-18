@@ -1,0 +1,318 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000000 /* AppMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000000 /* AppMain.swift */; };
+		A10000020000000000000000 /* LyricsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000020000000000000000 /* LyricsController.swift */; };
+		A10000030000000000000000 /* LyricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000030000000000000000 /* LyricService.swift */; };
+		A10000040000000000000000 /* MusicScriptBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000040000000000000000 /* MusicScriptBridge.swift */; };
+		A10000050000000000000000 /* TouchBarHostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000050000000000000000 /* TouchBarHostView.swift */; };
+		A10000060000000000000000 /* TouchBarSystemModalController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000060000000000000000 /* TouchBarSystemModalController.swift */; };
+		A10000070000000000000000 /* DFRPrivateLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = A20000070000000000000000 /* DFRPrivateLoader.m */; };
+		A10000080000000000000000 /* DFRPrivateWrapper.m in Sources */ = {isa = PBXBuildFile; fileRef = A20000080000000000000000 /* DFRPrivateWrapper.m */; };
+		A10000090000000000000000 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = A200000F0000000000000000 /* AppIcon.icns */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000010000000000000000 /* AppMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMain.swift; sourceTree = "<group>"; };
+		A20000020000000000000000 /* LyricsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsController.swift; sourceTree = "<group>"; };
+		A20000030000000000000000 /* LyricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricService.swift; sourceTree = "<group>"; };
+		A20000040000000000000000 /* MusicScriptBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicScriptBridge.swift; sourceTree = "<group>"; };
+		A20000050000000000000000 /* TouchBarHostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchBarHostView.swift; sourceTree = "<group>"; };
+		A20000060000000000000000 /* TouchBarSystemModalController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchBarSystemModalController.swift; sourceTree = "<group>"; };
+		A20000070000000000000000 /* DFRPrivateLoader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DFRPrivateLoader.m; sourceTree = "<group>"; };
+		A20000080000000000000000 /* DFRPrivateWrapper.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DFRPrivateWrapper.m; sourceTree = "<group>"; };
+		A20000090000000000000000 /* DFRPrivate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DFRPrivate.h; sourceTree = "<group>"; };
+		A200000A0000000000000000 /* DFRPrivateHeader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DFRPrivateHeader.h; sourceTree = "<group>"; };
+		A200000B0000000000000000 /* DFRPrivateWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DFRPrivateWrapper.h; sourceTree = "<group>"; };
+		A200000C0000000000000000 /* Obfuscation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Obfuscation.h; sourceTree = "<group>"; };
+		A200000D0000000000000000 /* MacTouchBarLyrics-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MacTouchBarLyrics-Bridging-Header.h"; sourceTree = SOURCE_ROOT; };
+		A200000E0000000000000000 /* MacTouchBarLyrics.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacTouchBarLyrics.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A200000F0000000000000000 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Resources/AppIcon.icns; sourceTree = SOURCE_ROOT; };
+		A20000100000000000000000 /* MacTouchBarLyrics-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "MacTouchBarLyrics-Info.plist"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000010000000000000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000010000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				A40000020000000000000000 /* Sources */,
+				A40000030000000000000000 /* Supporting Files */,
+				A40000040000000000000000 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000020000000000000000 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A40000050000000000000000 /* MacTouchBarLyrics */,
+				A40000060000000000000000 /* TouchBarHelper */,
+				A40000070000000000000000 /* DFRPrivate */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A40000030000000000000000 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				A200000D0000000000000000 /* MacTouchBarLyrics-Bridging-Header.h */,
+				A200000F0000000000000000 /* AppIcon.icns */,
+				A20000100000000000000000 /* MacTouchBarLyrics-Info.plist */,
+			);
+			path = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		A40000040000000000000000 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A200000E0000000000000000 /* MacTouchBarLyrics.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000050000000000000000 /* MacTouchBarLyrics */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000000 /* AppMain.swift */,
+				A20000020000000000000000 /* LyricsController.swift */,
+				A20000030000000000000000 /* LyricService.swift */,
+				A20000040000000000000000 /* MusicScriptBridge.swift */,
+				A20000050000000000000000 /* TouchBarHostView.swift */,
+			);
+			path = MacTouchBarLyrics;
+			sourceTree = "<group>";
+		};
+		A40000060000000000000000 /* TouchBarHelper */ = {
+			isa = PBXGroup;
+			children = (
+				A20000060000000000000000 /* TouchBarSystemModalController.swift */,
+			);
+			path = TouchBarHelper;
+			sourceTree = "<group>";
+		};
+		A40000070000000000000000 /* DFRPrivate */ = {
+			isa = PBXGroup;
+			children = (
+				A20000070000000000000000 /* DFRPrivateLoader.m */,
+				A20000080000000000000000 /* DFRPrivateWrapper.m */,
+				A40000080000000000000000 /* include */,
+			);
+			path = DFRPrivate;
+			sourceTree = "<group>";
+		};
+		A40000080000000000000000 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				A20000090000000000000000 /* DFRPrivate.h */,
+				A200000A0000000000000000 /* DFRPrivateHeader.h */,
+				A200000B0000000000000000 /* DFRPrivateWrapper.h */,
+				A200000C0000000000000000 /* Obfuscation.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000010000000000000000 /* MacTouchBarLyrics */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000020000000000000000 /* Build configuration list for PBXNativeTarget "MacTouchBarLyrics" */;
+			buildPhases = (
+				A30000020000000000000000 /* Sources */,
+				A30000010000000000000000 /* Frameworks */,
+				A30000030000000000000000 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacTouchBarLyrics;
+			productName = MacTouchBarLyrics;
+			productReference = A200000E0000000000000000 /* MacTouchBarLyrics.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000010000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					A50000010000000000000000 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+				};
+			};
+			buildConfigurationList = A70000010000000000000000 /* Build configuration list for PBXProject "MacTouchBarLyrics" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000010000000000000000;
+			productRefGroup = A40000040000000000000000 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000010000000000000000 /* MacTouchBarLyrics */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000030000000000000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000090000000000000000 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000020000000000000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000000 /* AppMain.swift in Sources */,
+				A10000020000000000000000 /* LyricsController.swift in Sources */,
+				A10000030000000000000000 /* LyricService.swift in Sources */,
+				A10000040000000000000000 /* MusicScriptBridge.swift in Sources */,
+				A10000050000000000000000 /* TouchBarHostView.swift in Sources */,
+				A10000060000000000000000 /* TouchBarSystemModalController.swift in Sources */,
+				A10000070000000000000000 /* DFRPrivateLoader.m in Sources */,
+				A10000080000000000000000 /* DFRPrivateWrapper.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A80000010000000000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A80000020000000000000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A80000030000000000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Sources/DFRPrivate/include",
+				);
+				INFOPLIST_FILE = "MacTouchBarLyrics-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qinhonglin.MacTouchBarLyrics;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "MacTouchBarLyrics-Bridging-Header.h";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A80000040000000000000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Sources/DFRPrivate/include",
+				);
+				INFOPLIST_FILE = "MacTouchBarLyrics-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qinhonglin.MacTouchBarLyrics;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "MacTouchBarLyrics-Bridging-Header.h";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A70000010000000000000000 /* Build configuration list for PBXProject "MacTouchBarLyrics" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000010000000000000000 /* Debug */,
+				A80000020000000000000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A70000020000000000000000 /* Build configuration list for PBXNativeTarget "MacTouchBarLyrics" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000030000000000000000 /* Debug */,
+				A80000040000000000000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A60000010000000000000000 /* Project object */;
+}
